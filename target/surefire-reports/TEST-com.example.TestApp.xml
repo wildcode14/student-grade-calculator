@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.TestApp" time="0.02" tests="3" errors="0" skipped="0" failures="0" flakes="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.TestApp" time="0.017" tests="3" errors="0" skipped="0" failures="0" flakes="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -14,7 +14,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\student\AppData\Local\Temp\surefire8205418523012253631\surefirebooter-20261224094001138_3.jar C:\Users\student\AppData\Local\Temp\surefire8205418523012253631 2026-12-24T09-40-00_626-jvmRun1 surefire-20261224094001138_1tmp surefire_0-20261224094001138_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\student\AppData\Local\Temp\surefire9209646118962555795\surefirebooter-20261224101334227_3.jar C:\Users\student\AppData\Local\Temp\surefire9209646118962555795 2026-12-24T10-13-34_110-jvmRun1 surefire-20261224101334227_1tmp surefire_0-20261224101334227_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\student\student-grade-calculator\target\test-classes;C:\Users\student\student-grade-calculator\target\classes;C:\Users\student\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\student\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -29,7 +29,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\student\AppData\Local\Temp\surefire8205418523012253631\surefirebooter-20261224094001138_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\student\AppData\Local\Temp\surefire9209646118962555795\surefirebooter-20261224101334227_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.13.0.2+1-LTS"/>
@@ -59,6 +59,6 @@
     <property name="java.class.version" value="65.0"/>
   </properties>
   <testcase name="testGradeA" classname="com.example.TestApp" time="0.01"/>
-  <testcase name="testGradeB" classname="com.example.TestApp" time="0.001"/>
-  <testcase name="testGradeF" classname="com.example.TestApp" time="0.001"/>
+  <testcase name="testGradeB" classname="com.example.TestApp" time="0.0"/>
+  <testcase name="testGradeF" classname="com.example.TestApp" time="0.0"/>
 </testsuite>
